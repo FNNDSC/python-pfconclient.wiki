@@ -15,9 +15,9 @@ The `pfconclient` package provides a `client` module with seven main methods amo
 
 ```python
 
-    from pfconclient import client
+from pfconclient import client
 
-    cl = client.Client('http://localhost:5006/api/v1/')
+cl = client.Client('http://localhost:5006/api/v1/')
 ```
 
-
+## `run_job` 
