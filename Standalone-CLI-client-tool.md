@@ -20,9 +20,7 @@ $> pfconclient http://localhost:5006/api/v1/ chris-jid-10 run --cmd_args '--save
 Run `ds` plugin until finished using the local output directory of a previous plugin as its input directory and get the resulting files in a local output directory:
 
 ```bash
-$> pfconclient http://localhost:5006/api/v1/ chris-jid-11 run --cmd_args '--saveinputmeta --saveoutputmeta --prefix lolo'
-   --auid cube --number_of_workers 1 --cpu_limit 1000 --memory_limit 200 --gpu_limit 0 --image fnndsc/pl-simpledsapp
-   --selfexec simpledsapp.py --selfpath /usr/src/simpledsapp --execshell python3 --type ds /tmp/sbin/out/chris-jid-10 /tmp/sbin/out/chris-jid-11
+$> pfconclient http://localhost:5006/api/v1/ chris-jid-11 run --cmd_args '--saveinputmeta --saveoutputmeta --prefix lolo' --auid cube --number_of_workers 1 --cpu_limit 1000 --memory_limit 200 --gpu_limit 0 --image fnndsc/pl-simpledsapp --selfexec simpledsapp.py --selfpath /usr/src/simpledsapp --execshell python3 --type ds /tmp/sbin/out/chris-jid-10 /tmp/sbin/out/chris-jid-11
 ```
 
 
