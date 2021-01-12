@@ -1,0 +1,1 @@
+The `pfconclient` module provides a Python programmatic interface. 
