@@ -29,7 +29,7 @@ Run ``fs`` plugin until finished using any local input directory and get the res
 ```python
 job_descriptors = {
     'cmd_args': '--saveinputmeta --saveoutputmeta --dir cube/uploads',
-    'cmd_path_flags': '--dir',
+    'cmd_path_flags': '--dir',   # flags with arguments of type 'path' or 'unextpath' should be specified here separated by comma
     'auid': 'cube',
     'number_of_workers': 1,
     'cpu_limit': 1000,
@@ -77,7 +77,7 @@ Submit ``fs`` plugin for execution using any local input directory and return wi
 ```python
 job_descriptors = {
     'cmd_args': '--saveinputmeta --saveoutputmeta --dir cube/uploads',
-    'cmd_path_flags': '--dir',
+    'cmd_path_flags': '--dir',  # flags with arguments of type 'path' or 'unextpath' should be specified here separated by comma
     'auid': 'cube',
     'number_of_workers': 1,
     'cpu_limit': 1000,
