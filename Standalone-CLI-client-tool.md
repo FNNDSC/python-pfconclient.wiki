@@ -3,9 +3,9 @@
 The CLI client provides five subcommands:
 
 1. `run`: Run plugin until finished and get the resulting files in a local directory
-2. `submit`: Submit plugin for execution and return
+2. `submit`: Submit plugin for execution and return without waiting for the plugin to finish
 3. `poll`: Keep polling for the execution status of a previously submitted plugin until it finishes
-4. `status`: Perform a single check of the execution status of a previously submitted plugin
+4. `status`: Perform a single check on the execution status of a previously submitted plugin
 5. `download`: Download the output files of a previously submitted plugin that has already finished
 
 
