@@ -50,7 +50,7 @@ $> pfconclient http://localhost:5006/api/v1/ chris-jid-12 poll
 
 ## `status` subcommand
 
-Perform a single check of the execution status of a previously submitted plugin:
+Perform a single check on the execution status of a previously submitted plugin:
 
 ```bash
 $> pfconclient http://localhost:5006/api/v1/ chris-jid-13 status
