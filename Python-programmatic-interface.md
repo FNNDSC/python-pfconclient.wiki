@@ -36,8 +36,8 @@ job_descriptors = {
     'memory_limit': 200,
     'gpu_limit': 0,
     'image': 'fnndsc/pl-simplefsapp',
-    'selfexec': 'simplefsapp.py',
-    'selfpath': '/usr/src/simplefsapp',
+    'selfexec': 'simplefsapp',
+    'selfpath': '/usr/local/bin',
     'execshell': 'python3',
     'type': 'fs'
     }
@@ -58,8 +58,8 @@ job_descriptors = {
     'memory_limit': 200,
     'gpu_limit': 0,
     'image': 'fnndsc/pl-simpledsapp',
-    'selfexec': 'simpledsapp.py',
-    'selfpath': '/usr/src/simpledsapp',
+    'selfexec': 'simpledsapp',
+    'selfpath': '/usr/local/bin',
     'execshell': 'python3',
     'type': 'ds'
     }
@@ -84,8 +84,8 @@ job_descriptors = {
     'memory_limit': 200,
     'gpu_limit': 0,
     'image': 'fnndsc/pl-simplefsapp',
-    'selfexec': 'simplefsapp.py',
-    'selfpath': '/usr/src/simplefsapp',
+    'selfexec': 'simplefsapp',
+    'selfpath': '/usr/local/bin',
     'execshell': 'python3',
     'type': 'fs'
     }
@@ -105,8 +105,8 @@ job_descriptors = {
     'memory_limit': 200,
     'gpu_limit': 0,
     'image': 'fnndsc/pl-simpledsapp',
-    'selfexec': 'simpledsapp.py',
-    'selfpath': '/usr/src/simpledsapp',
+    'selfexec': 'simpledsapp',
+    'selfpath': '/usr/local/bin',
     'execshell': 'python3',
     'type': 'ds'
     }
