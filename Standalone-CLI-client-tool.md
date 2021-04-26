@@ -62,5 +62,5 @@ $> pfconclient http://localhost:30006/api/v1/ chris-jid-13 status
 Download the output files of a previously submitted plugin that has already finished:
 
 ```bash
-$> pfconclient http://localhost:5006/api/v1/ chris-jid-13 download /tmp/sbin/out/chris-jid-13
+$> pfconclient http://localhost:30006/api/v1/ chris-jid-13 download /tmp/sbin/out/chris-jid-13
 ```
