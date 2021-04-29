@@ -1,6 +1,6 @@
 # `pfconclient` Python3 programmatic interface
 
-The `pfconclient` package provides a `client` module with seven main methods among others:
+The `pfconclient` package provides a `client` module with eight main methods among others:
 
 1. `run_job`: Run plugin until finished and get the resulting files in a local directory
 2. `submit_job`: Submit plugin for execution and return without waiting for the plugin to finish
@@ -9,7 +9,7 @@ The `pfconclient` package provides a `client` module with seven main methods amo
 5. `get_job_zip_data`: Download the output files of a previously submitted plugin that has already finished as a single zip file and return the content of the zip file
 6. `get_job_zip_file`: Download the output files of a previously submitted plugin that has already finished as a single zip file and save the file into a local directory
 7. `get_job_files`: Download the output files of a previously submitted plugin that has already finished as a single zip file and unpack the zip file's content files within a local directory
-
+7. `delete_job`: Delete a previously submitted plugin
 
 ## Instantiate the client:
 
@@ -167,3 +167,12 @@ local_dir = '/tmp/sbin/out/chris-jid-23'
 cl.get_job_files(job_id)
 ```
 
+
+### `delete_job` 
+
+Delete a previously submitted plugin:
+
+```python
+job_id = 'chris-jid-23'
+l_status = cl.delete_job(job_id)
+```
