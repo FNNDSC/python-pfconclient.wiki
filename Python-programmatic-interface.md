@@ -174,5 +174,5 @@ Delete a previously submitted plugin:
 
 ```python
 job_id = 'chris-jid-23'
-l_status = cl.delete_job(job_id)
+cl.delete_job(job_id)
 ```
