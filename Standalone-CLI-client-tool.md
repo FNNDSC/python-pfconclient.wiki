@@ -1,13 +1,13 @@
 # Standalone `pfconclient` CLI client
 
-The CLI client provides five subcommands:
+The CLI client provides six subcommands:
 
 1. `run`: Run plugin until finished and get the resulting files in a local directory
 2. `submit`: Submit plugin for execution and return without waiting for the plugin to finish
 3. `poll`: Keep polling for the execution status of a previously submitted plugin until it finishes
 4. `status`: Perform a single check on the execution status of a previously submitted plugin
 5. `download`: Download the output files of a previously submitted plugin that has already finished
-
+5. `delete`: Delete a a previously submitted plugin from the remote compute
 
 ## `run` subcommand
 
@@ -63,4 +63,13 @@ Download the output files of a previously submitted plugin that has already fini
 
 ```bash
 $> pfconclient http://localhost:30006/api/v1/ chris-jid-13 download /tmp/sbin/out/chris-jid-13
+```
+
+
+## `delete` subcommand
+
+Delete a previously submitted plugin from the remote compute:
+
+```bash
+$> pfconclient http://localhost:30006/api/v1/ chris-jid-13 delete
 ```
