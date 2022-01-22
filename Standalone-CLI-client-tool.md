@@ -12,8 +12,9 @@ The CLI client provides seven subcommands:
 
 ## `auth` subcommand
 
+```bash
 $> pfconclient http://localhost:30006/api/v1/ auth --pfcon_user pfcon --pfcon_password pfcon1234
-
+```
 
 ## `run` subcommand
 
