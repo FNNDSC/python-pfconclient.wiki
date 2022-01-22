@@ -14,10 +14,10 @@ The `pfconclient` package provides a `client` module with eight main methods amo
 ## Instantiate the client:
 
 ```python
-
 from pfconclient import client
 
-cl = client.Client('http://localhost:30006/api/v1/')
+token = client.Client.get_auth_token('http://localhost:30006/api/v1/auth-token/', 'pfcon', 'pfcon1234')
+cl = client.Client('http://localhost:30006/api/v1/', token)
 ```
 
 ## Methods usage
